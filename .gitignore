@@ -1,0 +1,4 @@
+.DS_Store
+.env
+# Large data files are distributed as release assets, not in git (see README)
+*.parquet

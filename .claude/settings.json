@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(/agentic-ai/exercises.md)",
+      "Read(./agentic-ai/exercises.md)",
+      "Read(**/exercises.md)",
+      "Edit(/agentic-ai/exercises.md)",
+      "Edit(./agentic-ai/exercises.md)",
+      "Edit(**/exercises.md)",
+      "Grep(/agentic-ai/exercises.md)",
+      "Grep(./agentic-ai/exercises.md)",
+      "Grep(**/exercises.md)"
+    ]
+  }
+}

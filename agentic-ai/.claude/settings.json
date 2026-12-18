@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(/exercises.md)",
+      "Read(./exercises.md)",
+      "Edit(/exercises.md)",
+      "Edit(./exercises.md)",
+      "Grep(/exercises.md)",
+      "Grep(./exercises.md)",
+      "Read(/deck/**)",
+      "Read(./deck/**)",
+      "Edit(/deck/**)",
+      "Edit(./deck/**)",
+      "Grep(/deck/**)",
+      "Grep(./deck/**)",
+      "Read(/src/**)",
+      "Read(./src/**)",
+      "Edit(/src/**)",
+      "Edit(./src/**)",
+      "Grep(/src/**)",
+      "Grep(./src/**)"
+    ]
+  }
+}
